@@ -1,0 +1,11 @@
+#+title: Development
+
+* Overview and Preface
+This is a weekend/side project, so any roadmap / planning will work around that situation. Pull requests are welcome as always, and I will review them when I have free time.
+* Guidelines
+- Code Style: https://ziglang.org/documentation/master/#Examples
+- Document methods where it makes sense to do so. Avoid overly verbose documentation or documentation which merely restates what code says.
+- Prefer standard library over bringing in additional depnedencies.
+- If additional depnedencies requried, prefer GNOME/GObject-based libraries as they will be easier to integrate and maintain within the context of a GTK application.
+* Roadmap
+TBD.
